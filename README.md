@@ -1,16 +1,16 @@
-# Token City
+# KAJ Labs
 
 ## AI-Powered Web3 Social & Discovery Platform
 
 > **Connect with people. Discover blockchain. Explore what's possible.**
 
-Token City is a global social platform in development that aims to help people discover, understand, and participate in blockchain and cryptocurrency through communities, creators, educational content, and interactive experiences.
+KAJ Labs is developing a global social platform that aims to help people discover, understand, and participate in blockchain and cryptocurrency through communities, creators, educational content, and interactive experiences.
 
-Our mission is to make Web3 accessible to everyone, regardless of technical knowledge. Rather than requiring users to understand blockchain before joining, Token City aims to introduce the technology through their existing interests, from art and gaming to entrepreneurship and technology.
+Our mission is to make Web3 accessible to everyone, regardless of technical knowledge. Rather than requiring users to understand blockchain before joining, the platform aims to introduce the technology through their existing interests, from art and gaming to entrepreneurship and technology.
 
 ## Project Status
 
-Token City is a development-stage project. The features below describe the intended product direction, not a verified list of live capabilities. The technical setup is retained from the supplied repository documentation and should be validated against the actual codebase.
+This KAJ Labs platform is a development-stage project. The features below describe the intended product direction, not a verified list of live capabilities. The technical setup is retained from the supplied repository documentation and should be validated against the actual codebase.
 
 ## Core Product Features (Planned)
 
@@ -58,7 +58,7 @@ The following stack is documented in the supplied README; versions and compatibi
 
 ```bash
 git clone <git-repository-url>
-cd TokenCity
+cd <repository-directory>
 
 # Install root dependencies
 npm install
