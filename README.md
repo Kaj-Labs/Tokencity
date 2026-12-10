@@ -1,31 +1,48 @@
-# DeepWhale
+# Token City
 
-## Decentralized AI-Powered Multi-Chain Gaming Platform
+## AI-Powered Web3 Social & Discovery Platform
 
-> **Blockchain Gaming on the 0G Network**  
-> DeepWhale is a gaming platform built on the **0G Network**, using decentralized AI. It supports multiple blockchains like **Ethereum (EVM)**, **Solana**, and more. Play-to-Earn (P2E) mechanics let you earn real crypto rewards.
+> **Connect with people. Discover blockchain. Explore what's possible.**
 
----
+Token City is a global social platform in development that aims to help people discover, understand, and participate in blockchain and cryptocurrency through communities, creators, educational content, and interactive experiences.
 
-## Current Features
+Our mission is to make Web3 accessible to everyone, regardless of technical knowledge. Rather than requiring users to understand blockchain before joining, Token City aims to introduce the technology through their existing interests, from art and gaming to entrepreneurship and technology.
 
-- **Decentralized AI**
-- **Multi-Chain Support**: Play on **Ethereum (EVM)**, **Solana**, and other supported blockchains. Your assets and rewards can move between chains.
-- **Play-to-Earn (P2E)**: Earn real **crypto rewards** while playing. Rewards are powered by the 0G Network's AI to make payouts fair.
-- **NFT Avatars**: Create and use **NFT avatars**, supported on Ethereum, and other networks.
-- **On-Chain Game Logic**: All gameplay is controlled by smart contracts.
-- **Token Integration**: Stake and earn with native tokens across different blockchains.
-- **Mobile and Desktop Ready**: The platform works on both **desktop** and **mobile** devices.
+## Project Status
 
----
+Token City is a development-stage project. The features below describe the intended product direction, not a verified list of live capabilities. The technical setup is retained from the supplied repository documentation and should be validated against the actual codebase.
 
-## Coming Soon
+## Core Product Features (Planned)
 
-- **More Games**: New games like **Blackjack**, **Roulette**, **Slots**, and others. All powered by decentralized AI.
-- **Tournaments**: Compete in cross-chain tournaments with prize pools. AI will manage the events and rewards.
-- **Social Features**: Chat, add friends, and interact with other players across different blockchains.
-- **Better P2E**: Improved reward systems that will work across all blockchains with the help of AI.
+- **Personalized Discovery** — A social feed featuring blockchain projects, creator stories, educational content, and discussions tailored to user interests and experience levels.
+- **Communities & Connections** — Interest-based communities where users can ask questions, exchange ideas, follow creators, and collaborate.
+- **Interactive Exploration** — Guided simulations and practical learning experiences covering wallets, digital collectibles, blockchain transactions, and community governance.
+- **AI Discovery Companion** — Context-aware explanations, personalized recommendations, and guided learning paths that help users navigate Web3 concepts.
+- **Growing Digital Identity** — User profiles reflecting interests, learning progress, community participation, and optional digital achievements.
+- **Multi-Chain Integration** — Explore support for Ethereum-compatible networks, Solana, and other ecosystems through carefully scoped integrations.
+- **Responsive Experience** — A web experience designed for desktop and mobile devices.
 
+## Development Roadmap
+
+| Phase | Proposed scope |
+| --- | --- |
+| 1 — Foundation | Authentication, user profiles, discovery feed, responsive interface |
+| 2 — Social ecosystem | Communities, creator publishing, following, messaging, moderation |
+| 3 — AI & education | AI companion, personalized discovery, guided lessons and simulations |
+| 4 — Web3 integrations | Optional wallet connections, digital achievements, multi-chain exploration |
+| 5 — Ecosystem growth | Creator tools, community events, project partnerships and internationalization |
+
+## Security & Privacy Goals
+
+- Make wallet connections optional for core social and educational features.
+- Clearly distinguish simulated activities from real blockchain transactions.
+- Require explicit user approval for any transaction or signature.
+- Never request or store wallet recovery phrases or private keys.
+- Protect personal data, provide moderation controls, and review integrations before production release.
+
+## Technology Stack
+
+The following stack is documented in the supplied README; versions and compatibility have not been independently verified.
 
 [![React](https://img.shields.io/badge/React-16.13.1-61dafb?logo=react)](#)
 [![Node.js](https://img.shields.io/badge/Node.js-Express-43853d?logo=node.js)](#)
@@ -41,7 +58,7 @@
 
 ```bash
 git clone <git-repository-url>
-cd DeepWhale
+cd TokenCity
 
 # Install root dependencies
 npm install
@@ -63,8 +80,8 @@ If npm reports `UNABLE_TO_VERIFY_LEAF_SIGNATURE` on Windows, Node 24.6 or newer 
 
 ## Config
 
-- **JWT issuance** – `POST /api/auth` in `controllers/auth.js` signs a JWT with `config.JWT_SECRET_KEY` (see `SESSION_EXPIRES_IN`). The payload only contains `user.id` so you can safely extend it.
-- **Client storage** – Tokens are pushed into Axios’ default headers via `client/src/helpers/setAuthToken.js`. Persist them in `localStorage`/`sessionStorage` from your auth screen and call `setAuthToken(token)` on boot.
+- **JWT issuance** – `POST /api/auth` in `controllers/auth.js` signs a JWT with `config.JWT_SECRET_KEY` (see `SESSION_EXPIRES_IN`). The documented payload contains `user.id`. Avoid including sensitive information in JWT claims.
+- **Client storage** – Tokens are pushed into Axios’ default headers via `client/src/helpers/setAuthToken.js`. The existing authentication flow can restore a token and call `setAuthToken(token)` on boot. Review token storage and XSS risks before production deployment.
 - **Protected routes** – `middleware/auth.js` expects the token in the `x-auth-token` header and injects `req.user`. Use the middleware on any route that needs authenticated identity.
 
 ## Contributing Guidelines
@@ -80,7 +97,7 @@ If npm reports `UNABLE_TO_VERIFY_LEAF_SIGNATURE` on Windows, Node 24.6 or newer 
 
 ### Pull Request Rules
 - Use clear PR titles:
-  - `feat: add tournament lobby UI`
+  - `feat: add community discovery feed`
 - PR description must include:
   - What changed  
   - Why it changed  
@@ -88,6 +105,6 @@ If npm reports `UNABLE_TO_VERIFY_LEAF_SIGNATURE` on Windows, Node 24.6 or newer 
   - Screenshots for UI updates  
 - Tag related issues/tasks.
 
-## Confidentiality
-This repository is proprietary to **0G AI**.
+## Confidentiality & Licensing
 
+The supplied repository documentation identifies the original repository as proprietary to **0G AI**. This README adaptation does not transfer ownership or grant permission to reuse or redistribute the underlying code. Confirm the applicable rights and licensing terms before publishing or distributing the adapted repository.
